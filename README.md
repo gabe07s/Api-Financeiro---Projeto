@@ -85,13 +85,4 @@ pytest
 
 **Seu Nome**  
 [LinkedIn](https://linkedin.com/in/seu-perfil) · [GitHub](https://github.com/seu-usuario)
-
-**Dicas para o README ficar realmente bom:**
-
-- **Coloque um print ou GIF** da aplicação no topo. É o que mais impressiona em poucos segundos.
-- **Teste as instruções do zero**, em outra pasta ou computador. Se alguém não conseguir rodar seguindo o README, o projeto perde muito valor.
-- **Mantenha o `requirements.txt` atualizado** (`pip freeze > requirements.txt`).
-- **Seja honesto na seção "Próximos passos".** Mostrar o que você sabe que falta passa maturidade.
-- **Escreva só o que o projeto já tem.** Não liste funcionalidades que ainda não existem.
-
-Como o projeto ainda não existe, você pode guardar esse modelo e ir preenchendo conforme avançar. Quando chegar nessa etapa, posso revisar seu README com você.
+seu README com você.
